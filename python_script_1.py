@@ -1,1 +1,1 @@
-print("Hwllo this is a test script.")
+print("Hello this is a test script.")
