@@ -1,2 +1,4 @@
-print(5+3)
-print(5-3)
+print("Addition: " + str(5 + 3))
+print("Subtraction: " + str(5 - 3))
+print("Multiplication: " + str(5 * 3))
+print("Division: " + str(5 / 3))
